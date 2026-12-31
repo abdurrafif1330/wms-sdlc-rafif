@@ -1,1 +1,2 @@
 ﻿Latihan Git & GitHub untuk tugas SDLC WMS
+Tambahan teks dari branch feature/latihan-branch

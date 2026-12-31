@@ -1,4 +1,4 @@
-# Warehouse Management System (WMS) - zestHUB
+# Warehouse Management System (WMS) - ZestHUB
 
 Repositori dokumentasi dan praktik Git/GitHub individu untuk tugas kelompok SDLC (**Praktik Kerja Lapangan / Magang**).
 

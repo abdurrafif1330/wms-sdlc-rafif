@@ -6,6 +6,3 @@ Catatan Demo Git & GitHub - Abdurrahman Rafif
    - Clone, Add, Commit, Push: Selesai
    - Branch & Merge (feature/latihan-branch -> main): Selesai
    - Pull dari GitHub: Selesai
-4. Catatan Tambahan:
-   - Tugas Kelompok: Dokumen Perancangan WMS (BAB I - VI)
-   - Fokus Bagian Rafif: Testing, Deployment, Maintenance, dan Pemilihan Model SDLC

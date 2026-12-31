@@ -1,2 +1,11 @@
-﻿Latihan Git & GitHub untuk tugas SDLC WMS
-Tambahan teks dari branch feature/latihan-branch
+Catatan Demo Git & GitHub - Abdurrahman Rafif
+=============================================
+1. Repository : https://github.com/abdurrafif1330/wms-sdlc-rafif
+2. Studi Kasus: Warehouse Management System (WMS) berbasis web
+3. Status Praktik Git:
+   - Clone, Add, Commit, Push: Selesai
+   - Branch & Merge (feature/latihan-branch -> main): Selesai
+   - Pull dari GitHub: Selesai
+4. Catatan Tambahan:
+   - Tugas Kelompok: Dokumen Perancangan WMS (BAB I - VI)
+   - Fokus Bagian Rafif: Testing, Deployment, Maintenance, dan Pemilihan Model SDLC
